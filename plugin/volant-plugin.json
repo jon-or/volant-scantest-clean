@@ -1,0 +1,9 @@
+{
+  "id": "scantest-clean",
+  "name": "Scan test (clean)",
+  "version": "0.0.1",
+  "server": "server.mjs",
+  "page": "page.mjs",
+  "fields": [{ "key": "days", "label": "Days to show", "type": "integer", "default": 7, "min": 1, "max": 14, "help": "How many days back the log lists done work items." }],
+  "app": { "icon": { "codicon": "calendar" } }
+}
